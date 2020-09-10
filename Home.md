@@ -169,6 +169,19 @@ What can you do in the Notification & actions Settings window?
 Leyft notifications frá forritum eða neitað öllum notifications.
 
 
+To force the web browser to close, highlight the browser, and click End task.
+Question:
+What happened?
+
+Hann lokaðist, útaf því þú slökktir á þeim process
+
+
+Open the web browser again. Right-click the web browser in the Task Manager.
+Question:
+What options are available?
+
+End task, Provide Feedback, run new task, always on top, search online.
+
 
 
 
