@@ -50,4 +50,128 @@ Tvær leiðir,
 
 2. niðurhalar gögnunum og setur á usb, endurræsir tölvuna og ýtir á F6 þegar þú sérð ASRock merkið. Síðan velur þú skránna
 
+**3.1.2.7 Lab - Install Third-Party Software in Windows**
+
+What is the default installation location for Packet Tracer?
+
+C:\Program Files\Cisco Packet Tracer 7.3.1
+
+Why does Microsoft recommend using Uninstall or change a program to remove an installed application?
+
+Svo allt í kringum forritið sé hreinsað í burtu að fullu, ekkert skilið eftir t.d. reg keys.
+
+**10.2.1.8 Lab - Create a Partition in Windows**
+
+What type of File System is used on the NEW VOLUME (I:)?
+
+FAT32
+
+How much Free Space is shown?
+
+1,99GB
+
+List the tabs found in the NEW VOLUME (I): Properties window?
+
+General, Tools, Hardware, Sharing, Customize, Previous Versions og ReadyBoost.
+
+What tabs are listed in the ITE Test Document Properties window? 
+
+General, Details og Previous Versions.
+
+What happens if you do not run as administrator when you open the command prompt?
+
+þá ertu ekki admin og færð líklegast Access Denied á öllu mikilvægum hlutnum sem þú ert að reyna breyta, þú hefur enginn almennileg réttindi.
+
+What type of File System is used for the ITE (I:) drive?
+
+NTFS
+
+What are the tabs in the ITE (I:) Properties window?
+
+General, Tools, Hardware, Sharing, Security, Customize, Quota, Previous Versions og ReadyBoost.
+
+When the volume was FAT32, there were six tabs. What are the names of the new tabs that were added
+after the volume was converted to NTFS?
+
+Security og Quota
+
+What are the tabs in the ITE Test Document Properties window?
+
+General, Security, Details og Previous Versions
+
+When the volume was FAT32, there were three tabs. What is the name of the new tab that was added
+after the volume was converted to NTFS?
+
+Security
+
+Why is there an additional Security tab in the properties window of documents stored on an NTFS volume?
+
+Til að hafa meiri stjórn á hverjir geta breytt og lesið gögnin, annað en FAT32 sem er oftast notað á USB.
+
+
+**11.1.2.10 Lab - Explore the Windows Desktop**
+
+List some of the icons that are on the Desktop.
+
+Recycle Bin, Microsoft Edge, Google Chrome, Cisco Packet Tracer en á fresh installi er það bara bin og edge.
+
+What type of information is available on the Desktop and Taskbar?
+
+Líklegast hvaða forrit eru oftast notuð, hvaða forrit eru í gangi, hvort internetið sé tengt, þráðlaus eða ekkert, hver staðan á hátalarnum er, hvaða tungumál lyklaborðið er stillt á, hvað klukkan er og svo notifications.
+
+Name a few applications listed in the Start Menu
+
+Cisco Packet Tracer, Google Chrome, Calculator, Camera, Cortana, Alarms & Clock
+
+Right-click an application or a Windows tile from within the Start Menu.
+Question:
+What are some of the available options?
+
+Pin to start, More og Uninstall
+
+What are the available options in the Taskbar settings?
+
+Lock Taskbar, auto hide taskbar, use small taskbar buttons, show badges on taskbar buttons, taskbar location og fl.
+
+What are the available options in the Task View settings?
+
+Hvað er opið, hvaða forrit þú hefur notað í gegnum daginn og svo takki til að búa til nýtt desktop umhverfi
+
+Navigate to Desktop 1 and open an application in Desktop 1.
+Open the same application in Desktop 2 that was opened in Desktop 1.
+Question:
+What happened?
+
+Þú opnaðir sama forritið en í mismunandi umhverfi.
+
+The Notification area on the right edge of the Taskbar provides system information.
+List some examples of system information below.
+
+Setting up a device, searching for display driver, new mail
+
+In Windows 7 and 8.x, you can customize the Notification Area. Click the triangle > Customize or click
+Start > navigate to Control Panel > Notification Area Icons.
+Questions:
+What are the behavior options for the icons?
+
+Sýna eða fela.
+
+Click Turn system icons on or off. List the system icons that can be enabled
+
+Clock, Volume, Network, Power(bara fyrir fartölvur), Input Indicator, Location, Action Center, Touch Keyboard, Windows Ink Workspace, Touchpad og Microphone.
+
+Action Center is a new feature in the notification center in Windows 10. Click the Notification icon in the
+Taskbar > select All settings or click Start > search for Settings. Then click System > click
+Notifications & action.
+Question:
+What can you do in the Notification & actions Settings window?
+
+Leyft notifications frá forritum eða neitað öllum notifications.
+
+
+
+
+
+
+
 
