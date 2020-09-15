@@ -169,6 +169,9 @@ What can you do in the Notification & actions Settings window?
 Leyft notifications frá forritum eða neitað öllum notifications.
 
 
+**11.1.3.4 Lab - Work with Task Manager**
+
+
 To force the web browser to close, highlight the browser, and click End task.
 Question:
 What happened?
@@ -182,9 +185,359 @@ What options are available?
 
 End task, Provide Feedback, run new task, always on top, search online.
 
+**Services tab.**
+
+Click the Services tab. Use the scroll bar on the right side of the Services window to view all the services
+listed
+Question:
+What statuses are listed?
+
+Stopped/Running, það sem er slökkt á og það sem er í gangi.
+
+Right-click on one of the services listed.
+Question:
+What are the available actions that can be taken?
+
+Start/stop fer eftir hvort það sé í gangi eða ekki, restart er í boði ef service er ekki í gangi. Open services, search online og go to details.
+
+**Performance tab.**
+
+Click the Performance tab. Select CPU to view the utilization in the left panel. Note: There is no CPU
+option in the Performance tab in Windows 7.
+Questions:
+What is the current utilization of the CPU?
+
+1-2% á 3.58ghz hraða
+
+How many streams of instructions (i.e. Threads) are currently running?
+
+1268 Threads
+
+How many Apps, Background processes, and Windows processes (i.e Processes) are currently running?
+
+137
+
+Click on the Memory Chart in the left panel of the Performances tab. Note: There is no CPU option in
+the Performance tab in Windows 7.
+Question:
+What is the total physical memory (MB)?
+
+8000mb(8gb)
+
+What is the available physical memory (MB)?
+
+5400MB
+
+How much physical memory (MB) is being used by the computer?
+
+2200MB
+
+Click the Ethernet Chart in the left panel of the Performances tab. Note: There is no Ethernet option in
+the Performance tab in Windows 7. Click the Networking tab in Windows 7 for the Ethernet information.
+Questions:
+What is the link speed? What type of Ethernet Adapter is in use on this computer?
+
+100Kbps, Realtek PCIe GbE Family Controller
+
+What type of network connection (i.e Connection type) is in use?
+
+Ethernet
+
+What is the IPv4 address of the PC? Note: This information is not available in the Networking tab in
+Windows 7
+
+IPv4 - 10.1.214.74
+
+**Processes tab**
+
+Click the Processes tab.
+b. Click the Memory heading. Click the Memory heading a second time.
+Question:
+What effect does this have on the columns?
+
+Sýnir hvaða proccess er að nota mest af minninu(RAM)
+
+Right-click on the Memory heading, and then select Resource values > Memory > Percents.
+Note: Resource values options are not available in Windows 7.
+Questions:
+What affect does this have on the Memory column?
+
+Sýnir hlutföllin af notkun í prósentum.
+
+How could this be useful?
+
+Hjálpar að finna út hvaða forrit eru að éta upp resources hjá þér.
+
+Open a web browser.
+e. Return to the Task Manager. Click the Name heading.
+Note: The category options are not available in Windows 7.
+Question:
+The listed processes are divided by categories. What categories are listed?
+
+Apps, Background processes og Windows processes
+
+**Users tab**
+
+Click the Users tab to list the usernames who are logged into the system.
+b. Right-click a username. What are the available options?
+
+Expand, Disconnect og Manage user accounts
+
+**Startup, App history and Details tabs.**
+
+The Startup tab lists the processes that are started automatically during Windows startup. Click the
+Startup tab. Right-click a process and list the available options below.
+
+Disable/Enable, open file location, search online og properties.
+
+The App history tab lists the historical resources usage.
+Question:
+What type of information can you get from this list?
+
+CPU time, Network notkun, Metered network og Tile updates.
+
+The Details tab displays process information such as process ID (PID), status, and memory utilization.
+Right-click a process and list the available options below.
+
+End task, end process tree, Provide feedback, set priority, set affinity, Analyze wait chain, UAC virtualization, create dump file, open file location, search online, properties og Go to service(s)
+
+Why is it important for an administrator to understand how to work within the Task Manager?
+
+Það einfaldar hluti mjög og þú færð góðar upplýsingar um hvað er verið að nota í kerfinu og hvort það sé verið að bottlenecka einhverstaðar.
+
+**11.1.4.11 Lab - Working with File Explorer**
+
+a. Click Start. Search for File Explorer or Windows Explorer.
+b. Click Desktop on the left panel.
+c. In the right panel, right-click New > Folder to create a new folder on the Desktop. Name this new folder,
+Folder1.
+d. Create another folder and name it Folder2.
+e. Move Folder2 into Folder1. Click Folder2 and select Move to > Choose location in the Ribbon Home
+menu to move Folder2 into Folder1 or you can use your mouse to drag-and-dropFolder2 into Folder1.
+Question:
+What happened with Folder1 and Folder2 on the Desktop?
+
+Folder2 fór inn í Folder1 þannig Folder1 er eini sem er sýnilegur frá desktop.
+
+What is the file extension for the text document?
+
+.txt
+
+Make a copy of the text document and place it in Folder2.
+Question:
+How would you do it?
+
+Ctrl + c á txt fileið og ctrl + v í Folder2
+
+Right-click the text document > click Properties. Click the Details tab.
+What are the attributes associated with this file?
+
+A
+
+j. Now create a folder named Folder3 inside Folder2.
+Questions:
+What is the complete path to Folder3? (Hint: One way to find this information is in the folder properties.)
+
+C:\Users\Notandi\Desktop\Folder1\Folder2\Folder3
+
+In Windows 8.x and 10, which directories are listed under Folders? (Note: There is no Folders heading in
+Windows Explorer.)
+
+C:\Users\Notandi\Desktop
+
+Navigate to the Desktop within File Explorer or Windows Explorer.
+l. Drag and drop Folder1 onto Quick Access (Windows 10) or Favorites (Windows 7 and 8.x).
+Question:
+What happened? Why would you want to do this?
+ 
+Ef þú ert oft að nota þessa möppu þá er hentugt að hafa hann í flýti aðganginum, þarf þá bara að opna file explorer og ýta á möppuna vinstra megin og þú ert kominn inn.
+
+Within the File Explorer or Windows Explorer, navigate to the Local Disk (C:).
+Question:
+What are folders listed in the Local Disk (C:)?
+
+Intel, PerfLogs, Program Files, Program Files (x86), Users og Windows
+
+Open the Users folder. List all the folders in the directory.
+
+Notandi og Public
+
+Open the folder associated with your username.
+Question:
+Were you able to open it? Explain
+
+Já að því að ég er admin á þessari tölvu þannig ég get opnað hvaða user sem er ef þeir væru fleiri og þetta er líka aðgangurinn sem ég er inn á.
+
+Open the folder associated with another username if it is available on the PC.
+Question:
+Were you able to open it? Explain. (Note: Windows 7 does not display other users’ folders.)
+
+Já, það er bara einn annar aðgangur sem er Public þannig það er ekkert sem hindrar mig að opna það.
+
+Notice the Public folder. This folder is accessible to any local users on the PC. Furthermore, it can be
+configured to be accessible for networked users.
+Question:
+Open the Public folder. List all the folders in the directory.
+
+Public Documents, Public Downloads, Public Music, Public Pictures og Public Videos
+
+**Windows Libraries**
+
+a. To access the library, click Start Open File Explorer or Windows Explorer.
+b. For Windows 8.x and 10, right-click the left panel. Click Show libraries.
+c. Expand the Libraries.
+Question:
+Which folders or files listed under the Libraries heading?
+
+Documents, Music, Pictures og Videos.
+
+A new library can also be created. Right-click Libraries > click New > click Library. Provide a name for
+the new library.
+e. Include Folder1 in the new library, Folder1 on the Desktop can be added to the Libraries. Navigate to the
+Desktop. Right-click Folder1 > click Include in library > select the new library you created
+Select the library you created in the left panel. Click the Library Tools tab and select Manage library.
+Question:
+How would you remove the directory of Folder1 from the library without deleting Folder1 and its contents
+from the computer?
+
+Ýtir á folderin og ýtir svo á remove.
 
 
+**11.2.1.5 Lab - Explore Control Panel Categories**
 
+a. To open the Control Panel, click Start and search for Control Panel.
+b. In the Control Panel, click the View by: drop-down box.
+Question:
+What are the viewing options?
+
+Category
+
+Select the Categories view as necessary.
+Name a few of the Control Panel categories
+
+System and Security, Network and Internet, Hardware and Sound, Pograms, User Accounts, Appearance and Personalization, Clock and Region og Ease of Access
+
+**System and Security**
+
+The System and Security category provides computer system information and settings and configures the
+computer security settings.
+Navigate to the System and Security category in the Control Panel. Use the subcategories to answer the
+following questions.
+Questions:
+Which subcategory would help you troubleshoot common problems?
+
+Security and Maintenance -> Troublehoot common computer problems
+
+Which subcategory allow a program through Windows Firewall?
+
+Windows Defender Firewall -> Allow an app through Windows Firewall
+
+
+**Network and Internet**
+
+The Network and Internet category allows you to view the network status and configure network related
+setting and preferences.
+Question:
+Which subcategory allows you to view the basic network information and set up connections?
+
+Network and Sharing Center
+
+**Hardware and Sound**
+
+The Hardware and Sound category allows you to add and configure hardware devices including printers and
+Bluetooth capable devices, customize power options, and adjust sound related settings.
+Questions:
+Which subcategory allows you to choose what happens when you insert a media or device?
+
+AutoPlay
+
+Which subcategory allows you to add a printer?
+
+Devices and Printers
+
+**Programs**
+
+The Programs category provides program installation and uninstallation and the selection of specific
+programs that the Windows operating system will use by default. This category also allows you to
+install/uninstall windows features such as remote access and file transfer clients.
+Questions:
+Which subcategory would you use to have a specific file type always open in a specified program?
+
+Default Programs
+
+Which subcategory would you use to uninstall a program?
+
+Programs and Features -> uninstall a program
+
+Which subcategory would you use to install the Windows telnet client?
+
+Programs and Features -> Turn Windows features on or off
+
+**User Accounts**
+
+The User Accounts category allows you to adjust user settings, such as account types and change
+passwords.
+Questions:
+Which subcategory would you use change the account type from administrator to standard?
+
+User Accounts -> Change account type
+
+Which subcategory would you use to view, edit, or remove the web and Windows credentials?
+
+Credential Manager -> Manage Windows Credentials
+
+**Appearance and Personalization**
+
+The Appearance and Personalization category allows you to configure the look and feel of Windows, such as
+the taskbar, navigation, and File Explorer options.
+Questions:
+Which subcategory would you use to customize the Taskbar?
+
+Taskbar and Navigation -> Navigation properties
+
+Which subcategory would you use to show hidden files and folders?
+
+File explorer options -> Show hidden files and folders
+
+Which subcategory would you use to show extensions for known file types?
+
+File explorer options -> Show hidden files and folders
+
+**Clock and Region**
+
+The Clock and Region category allows you to change the date, time, and region settings in Windows 10. In
+Windows 8.1 and 7, the Clock, Language, and Region category allows you to change the language settings in
+addition to date, time, and region settings.
+Questions:
+Which subcategory would you use to change the time zone?
+
+Date and Time -> Change the time zone
+
+Which subcategory would you use to change date format?
+
+Region -> Change date, time, or number formats
+
+Which subcategory would you use to synchronize the time on a computer with a specific web server on the
+Internet?
+
+Date and Time -> internet Time
+
+**Ease of Access**
+
+The Ease of Access category allows you to customize the Windows operating system for all types of users.
+This category also provides the configuration of voice control of the computer.
+Questions:
+Which subcategory would you use to configure the computer to read aloud any text on the screen?
+
+Ease of Access Center
+
+Which subcategory would you use to improve the computer’s ability to understand your voice and improve the
+dictation accuracy?
+
+Speech Recognition
+
+
+**11.2.2.3 Lab - User Accounts**
 
 
 
