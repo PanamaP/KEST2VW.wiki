@@ -716,3 +716,8 @@ What is the full path name to the example file name?
 C:\PerfLogs\DESKTOP-7V535RB_20200915-000001\DataCollector01.csv
 
 **Collect and view the data.**
+
+Question:
+What does the column farthest to the right show?
+
+Available MBytes
