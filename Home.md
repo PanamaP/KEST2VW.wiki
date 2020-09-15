@@ -540,4 +540,179 @@ Speech Recognition
 **11.2.2.3 Lab - User Accounts**
 
 
+Select Administrator as the account type and click Change Account Type.
+Question:
+What is the advantage of having most users work within a Standard user account?
 
+
+Geta ekki skapað eins mikil vandamál fyrir admin.
+
+Select the account to be deleted. Click Delete the account.
+Question:
+For this lab, select Delete Files. What are the other options? When would you choose the other options?
+
+Keep files, ef þú hefur einhver not af gögnunum
+
+Why is it important to protect all accounts with strong passwords?
+
+Svo enginn annar kemst inna þau
+
+2. Why would you create a user with Standard privileges?
+
+Svo þeir geta ekki skapað óþarfa vandamál
+
+3. In what type of situation would an IT administrator delete a user account and choose to keep the files of that
+user account instead of deleting them?
+
+Ef það þarf ennþá að nota gögnin en manneskjan var mögulega rekinn.
+
+**11.2.5.8 Lab - Manage Virtual Memory**
+
+**Open System Properties**
+a. Navigate to the Control Panel. In the Small icons view, click System.
+b. In the System window, click Advanced system settings.
+c. In the System Properties window, select the Advanced tab and click Settings under the Performance
+heading.
+d. In the Performance Options window, click the Advanced tab.
+Question:
+What is the current size of the virtual memory (paging file)?
+
+1920MB
+
+**Make virtual memory changes.**
+
+a. Click Change in the Virtual memory area to open the Virtual Memory window.
+b. Remove the check mark from Automatically manage paging file size for all drives.
+Question:
+What Drive [Volume Label] contains the paging file?
+
+C:
+
+Choose the I: drive. Select the Custom size: radio button.
+Question:
+What is the recommended paging file size for all drives?
+
+1879MB
+
+The Virtual Memory window opens displaying the new paging file information. Verify your changes.
+Question:
+What Drive [Volume Label] contains the paging file?
+
+Engin báðir með None
+
+Why would you ever change the default virtual memory page file settings in Windows?
+
+Ef þú ert ekki með nógu mikið ram og þarf stærra page file til að stýrikerfið sé stöðugt.
+
+**11.2.6.2 Lab - Use Device Manager**
+
+**Open Device Manager**
+
+a. Log on to the computer as an administrator.
+b. Click Control Panel. In the Small icons view, select Device Manager.
+Questions
+What information is listed in the Device Manager window? Why would you use it?
+
+Öll driveinn sem tengt eru við og í tölvunni, til að tékka hvort allir driver-ar séu inni og hvort það sé einhver vandamál með þá, getur líka disable-að drivera þar.
+
+Browse through the menus displayed at the top of the Device Manager window. How would you install
+driver software for an older device that may not be automatically recognized by the Windows operating
+system?
+
+Add legacy software
+
+**Display the monitor settings on your computer.**
+
+In the Generic Non-PnP Monitor Properties window, select the Driver tab. This window displays the
+software driver information that is currently installed for this monitor.
+Question:
+What additional information does Driver Details provide?
+
+General, Driver, Details og Events
+
+Click Update Driver.
+Question:
+What two options do you have for updating the driver?
+
+Search automatically for driver og Browse my computer for drivers.
+
+From the Update Driver Software window, click Cancel to return to the Monitor Properties window.
+Questions:
+What does the Roll Back Driver button do? The Roll Back Driver can be grayed out on your computer,
+why would it be grayed out?
+
+Fer til baka á eldri útgáfu af driverinum, ef takkinn er grár þá er ekki til eldri útgáfa á tölvunni.
+
+What are the other available options?
+
+Driver Details, update driver, disable device og uninstall device
+
+**11.3.1.11 Lab - Monitor and Manage System Resources**
+
+
+Scroll to the Computer Management window under the Services heading so you see the Windows
+Defender Antivirus Network Inspection Service (Windows 10) or Windows Defender Service
+(Windows 8.1) or Window Defender (Windows 7).
+Question:
+What is the status of the service?
+
+Running
+
+Navigate back to Services. (Control Panel in Small icons view > Administrative Tools > Services).
+Click Action > click Refresh.
+Look for Windows Defender Antivirus Network Inspection Service (Windows 10) or Windows
+Defender Service (Windows 8.1) or Window Defender (Windows 7). Record the Windows Defender
+status
+
+ekkert
+
+In the General tab, what is listed as the Source of the event? What is the severity level?
+
+SecurityCenter, information
+
+**Verify printing service**
+
+a. Open Notepad. Click Start and search for Notepad.
+b. In Notepad, click File > Print. Record a listed printer below. Note: You do not need to install a physical
+printer.
+
+Microsoft Print to PDF
+
+**Stop print spooler**
+
+a. Open the Services console. (Control Panel > Administrative Tools > Services)
+b. Right-click Print Spooler and select Stop.
+c. Navigate to Notepad. Attempt to print.
+Question:
+What message did you receive? How would you fix this?
+
+Þarf að install printer til að nota
+
+**Explore DHCP Client service**
+
+a. In the Services console, search for DHCP Client. Right-click DHCP Client and select Stop.
+Question:
+When DHCP Client stops, what other services will also be stopped?
+
+IP Helper
+WinHTTP Web Proxy Auto-Discovery Service
+Network List Service
+Network Location Awareness
+
+Click No in the Stop Other Services window.
+Question:
+Why is it important to exercise care when managing services?
+
+Því þú getur eyðilagt margar stillingar tímabundið með að slökkva á ákveðnum services t.d. eins og DHCP Client mun rugla í net tengingunni þinni
+
+
+** Format the data collector set.**
+a. Expand User Defined and select Memory Logs in the left pane. Right-click Data Collector01 and rightclick Properties.
+b. In DataCollector01 Properties window, change the Log format: field to Comma Separated.
+c. Click the File tab.
+Question:
+What is the full path name to the example file name?
+
+C:\PerfLogs\DESKTOP-7V535RB_20200915-000001\DataCollector01.csv
+
+**Collect and view the data.**
