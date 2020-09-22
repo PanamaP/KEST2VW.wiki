@@ -721,3 +721,51 @@ Question:
 What does the column farthest to the right show?
 
 Available MBytes
+
+**11.3.2.7 Lab - System Utilities**
+
+**11.3.2.8 Lab - Manage System Files**
+
+**11.4.1.5 Lab - Work in the Windows Command Shell**
+
+**Display command help from the command prompt.**
+
+You can display command line help using the help command. For more information on a specific command,
+type the command followed by /?.
+a. At the command prompt, type help and press Enter. A list of commands is displayed.
+b. The results from the help command are too long to display on one page so you can only readily see the
+last portion. To allow you to see it one page at a time, enter the command help | more at the prompt. The
+more command can paginate the results of another command when combining with | (pipe) and more.
+C:\Users\ITEUser> help | more
+For more information on a specific command, type HELP command-name
+ASSOC Displays or modifies file extension associations.
+ATTRIB Displays or changes file attributes.
+BREAK Sets or clears extended CTRL+C checking.
+BCDEDIT Sets properties in boot database to control boot loading.
+CACLS Displays or modifies access control lists (ACLs) of files.
+CALL Calls one batch program from another.
+CD Displays the name of or changes the current directory.
+CHCP Displays or sets the active code page number.
+-- More --
+c. To see the next page, press the spacebar. What happens when you press enter?
+
+Space sýnir næstu 'síðu' en enter sýnir næsta hlut, einn í einu.
+
+d.
+Skipun | Virkni
+--- | ---
+CD |
+CHKDSK |
+COPY |
+DEL |
+DIR |
+DISKPART |
+EXIT |
+FORMAT |
+GPRESULT |
+MD |
+TASKLIST |
+RD |
+ROBOCOPY |
+SHUTDOWN |
+XCOPY |
