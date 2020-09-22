@@ -751,21 +751,50 @@ c. To see the next page, press the spacebar. What happens when you press enter?
 
 Space sýnir næstu 'síðu' en enter sýnir næsta hlut, einn í einu.
 
-d.
+**Fill out the function.**
+
 Skipun | Virkni
 --- | ---
-CD |
-CHKDSK |
-COPY |
-DEL |
-DIR |
-DISKPART |
-EXIT |
-FORMAT |
-GPRESULT |
-MD |
-TASKLIST |
-RD |
-ROBOCOPY |
-SHUTDOWN |
-XCOPY |
+CD | Sýnir hvar þú ert í kerfasafninu og getur einnig fært þig í aðra möppu.
+CHKDSK | Skoðar stöðuna á geymsludisknum hvort einhver vandamál séu eða ekki.
+COPY | Afritar möppu/r á annan stað.
+DEL | Eyðir möppu/m
+DIR | Sýnir allar möppur og undirskrár í skrá.
+DISKPART | Sýnir eða breytir diskadeild.
+EXIT | lokar cmd.exe forritinu.
+FORMAT | Breytir sniði disks til noktun á windows.
+GPRESULT | Sýnir hópa stefnureglu upplýsingar fyrir vél eða notanda.
+MD | Býr til kerfasafn.
+TASKLIST | Sýnir allar verkeiningar og þjónustur sem eru í gangi.
+RD | Eyðir kerfasafni.
+ROBOCOPY | Ítarlegt hjálparforrit til að afrita skrár og kerfasafns tré.
+SHUTDOWN | Slekkur almennilega staðvært á tölvu eða á fjartengdri tölvu. 
+XCOPY | Afritar skrár og kerfasafns tré.
+
+How would you create these folders C:\Users\ITEUser\a\b\c if your current directory is C:\Users\ITEUser?
+
+mkdir a\b\c
+
+What command would you use to verify the creation of the nested directories?
+
+tree
+
+Clear the screen using the command line.
+Question:
+What command did you use?
+
+cls
+
+Press F7 on the keyboard for the command history.
+Question:
+What is the last command that you have used? Press Esc on the keyboard to exit the dialog box.
+
+cls
+
+Press up arrow to display the last command used.
+Question:
+What is the last command?
+
+cls
+
+
