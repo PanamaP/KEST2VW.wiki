@@ -1,4 +1,4 @@
-Tölvuíhlutir
+Tölvuíhlutir |
 
 --- | ---
 test | test
