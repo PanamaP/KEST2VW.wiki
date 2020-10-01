@@ -770,9 +770,105 @@ Restart the computer.
 Question:
 What is the color of the desktop?
 
+Blue
+
+Why would it be beneficial to add snap-ins to the mmc that are for other computers on the network?
+
+Þæginlegt að hafa allt á sama stað til að laga og skoða
+
+2. After restarting the computer, why was the desktop color changed?
+
+Afþví að regkey var loadaður við endurræsingu.
 
 
 **11.3.2.8 Lab - Manage System Files**
+
+Under the System Summary heading locate and list the following:
+
+Processor: i3-4160
+
+BIOS Version/Date: P1.60 12/22/2015
+
+Total Physical Memory: 7.68 GB
+
+Under the Hardware Resources heading, locate and list the following:
+DMA channels and the device using the resources.
+
+Channel 4 - Direct memory access controller
+
+
+Under the Components heading locate and list the following:
+
+Adapter Description: Ethernet 802.3
+
+Adapter RAM: 0xF0404000-0xF0404FFF
+
+
+Under the Software Environment heading, where would you find the applications that automatically load
+when the computer boots?
+
+Startup Programs
+
+Question:
+What are the startup options?
+
+Normal startup, Diagnostic startup og selective startup
+
+Click the Services tab. This tab lists the computers services and status.
+Question:
+Can you enable and disable services at this tab?
+
+Já.
+
+Click the Tools tab.
+Question:
+What can you do in this tab?
+
+Opnað helstu tools.
+
+
+**Review DirectX Diagnostics.**
+
+Make sure the System tab is active.
+Question:
+What does this tool report?
+
+System information, kerfisupplýsingar.
+
+Click Next Page until you are at the Display tab.
+Question:
+What information is listed on this page?
+
+Skjákorts upplýsingar.
+
+Click Next Page until you are at the Sound tab.
+Question:
+What information is listed on this page?
+
+Upplýsingar um hljóðtæki, t.d. hátalarinn sem er tengdur við tölvuna.
+
+
+Click Next Page until you are on the Input tab.
+Question:
+What information is listed on this page?
+
+Upplýsingar um hljóðtæki, t.d. heyrnatól
+
+List any additional tabs in your DirectX Diagnostic Tool window below.
+Question:
+What information is listed on these extra tabs?
+
+Input, öll jaðartæki sem tengd eru við tölvuna, t.d. mús og lyklaborð.
+
+
+Why would it be beneficial to turn off a service in the system configuration?
+
+Til að finna út hvort það service er að hindra eða hafa áhrif á tölvuna.
+
+2. When would you use the startup tab of the system configuration tool?
+
+Þegar þú þarft að safe boota til að finna út hvað sé að, til að hreinsa vírusa.
+
 
 **11.4.1.5 Lab - Work in the Windows Command Shell**
 
@@ -844,5 +940,139 @@ Question:
 What is the last command?
 
 cls
+
+
+**11.4.2.7 Lab - File System Commands**
+
+Type cd at the command prompt.
+Question:
+What is the current directory?
+
+C:\Users\Notandi
+
+Type cd ITEfolder3 at the command prompt and press Enter.
+Question:
+Which folder are you in now?
+
+ITEfolder3
+
+Create ITEfolder4 in the current directory. Within the ITEfolder4 folder, create a folder named
+ITEfolder5. Use the dir command to verify the folder creation.
+Question:
+What command or commands did you use to create the nested folders?
+
+md ITEfolder4\ITEfolder5
+
+
+Type cd .. to change the current directory. Each .. is a shortcut to move up one level in the directory tree.
+Question:
+After issuing the cd .. command, what is your directory now?
+
+ITEfolder4
+
+What would be the current directory if you issue this command at
+C:\Users\ITEUser\ITEfolder3\ITEFolder4?
+
+Sama og ég er í.
+
+
+To delete a file or multiple files, use the del command with the file names at the prompt.
+Question:
+What single command would you use to delete all the files with doc2 in the filename? Use the command
+to remove the files with doc2 in the filename.
+
+del doc2*
+
+What command would you use to delete all the files in the directory? Use the command to remove the
+files.
+
+del *
+
+Use help xcopy or xcopy /? to determine which switch would allow the xcopy command to copy all the
+files and directories.
+Question:
+What option allows you to copy all the files and directories, including the empty directories?
+
+/E
+
+Use the rd ITEfolder1 to delete the directory. Verify the directory removal using the dir command.
+Were you able to delete the directory? Explain.
+
+Nei, afþví að mappan er ekki tóm
+
+Use rd /? command to determine the switch that allows the deletion of a non-empty directory.
+
+/S
+
+
+What are the advantages of using CLI vs. GUI?
+
+GUI er einfaldara og þú þarft ekki að læra eins mikið en með CLI hefur þú fleiri möguleika ef þú veist hvað þú ert að gera.
+
+
+
+**Explore the chkdsk command**
+
+Open the help page the command chkdsk. Enter help chkdsk or chkdsk /? at the prompt to answer the
+following questions:
+Questions:
+What is the option to fix errors on the drive?
+
+/F
+
+What is the option to force the volume to dismount first if necessary?
+
+/X
+
+What is the option to locate bad sectors and recover readable information?
+
+/R
+
+
+Enter the chkdsk command to check the C:\ drive with the options from the questions in the previous
+step.
+Question:
+What happened? Explain.
+
+Get ekki gert neitt af þeim valmöguleikum því ég er ekki með cmd opið sem administrator.
+
+Note that the volume will be checked when the system restarts that next time because the volume is in
+use and it cannot be checked at this time.
+Question:
+What is the file system of the drive?
+
+NTFS
+
+Question:
+Enter list partition to list all the partitions on the disk. How many partitions are on the disk? 
+
+5
+
+Question:
+What option is used to determine the maximum number of bytes that the volume can be shrink by?
+
+
+QUERYMAX
+
+Use the shrink command with the option querymax to determine the maximum number of bytes that the
+volume can be shrink by.
+Question:
+What is the maximum number of reclaimable bytes?
+
+
+1314 MB
+
+
+**11.4.4.2 Lab - Task and System CLI Commands**
+
+Open a command prompt. At the prompt, enter the tasklist command.
+C:\Users\ITEUser> tasklist
+Question:
+What command would you use to display the results of tasklist one page at a time?
+
+
+
+
+
 
 
