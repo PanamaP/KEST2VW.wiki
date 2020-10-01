@@ -724,6 +724,54 @@ Available MBytes
 
 **11.3.2.7 Lab - System Utilities**
 
+Within your custom console, navigate to the Event Viewer.
+Question:
+What was the path you use to navigate to the Event Viewer?
+
+Computer Management > System Tools > Event Viewer
+
+**Part 2: Registry Editor**
+Step 1: Change your desktop background settings.
+a. Right-click the Desktop > select Personalize.
+Question:
+What is the background picture?
+
+Default windows myndin.
+
+Question:
+What is the data value of the Background (hint – it has three numbers that correspond to red, green, and
+blue)?
+
+Value data = 0 99 177
+
+Notepad opens displaying the contents of BlueBKG.reg.
+Question:
+What is the data value of the Background?
+
+0 99 177
+
+Question:
+What is the data value of the Background? Compare the new value in the Registry to the value saved in
+BlueBKG.reg.
+
+Data value = 232 17 35
+BlueBKG.reg = 0 99 177
+
+Questions:
+What is the data value of the Background?
+
+0 99 177
+
+What is the color of the desktop?
+
+Rauður
+
+Restart the computer.
+Question:
+What is the color of the desktop?
+
+
+
 **11.3.2.8 Lab - Manage System Files**
 
 **11.4.1.5 Lab - Work in the Windows Command Shell**
