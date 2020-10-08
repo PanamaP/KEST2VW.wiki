@@ -1070,6 +1070,91 @@ C:\Users\ITEUser> tasklist
 Question:
 What command would you use to display the results of tasklist one page at a time?
 
+Tasklist | more
+
+Questions:
+What is the option to list the modules that are associated with a task?
+
+/m
+
+What command would you use if you want to find all the tasks that use the module oleaut32.dll? List a
+few tasks that uses oleaut32.dll.
+
+tasklist /m oleaut32.dll
+
+Microsoft edge, skypeApp.exe, dllhost.exe, notepad.exe etc
+
+Questions:
+What command would you use to find out all the tasks that are associated with your username?
+
+tasklist /fi 'username eq notandi'
+
+What command would you use to find out all the processes that have been running for more than 1 hour
+and 40 minutes?
+
+tasklist /fi 'cputime eq 01:40:00'
+
+
+**Step 2: The taskkill command**
+
+Use the taskkill help command to review the command syntax and the available options.
+C:\Users\ITEUser> taskkill /?
+Question:
+What command would you use if you wanted to terminate all process owned by a particular user?
+
+
+taskkill /fi 'username eq notandi'
+
+
+**Part 2: System CLI Commands**
+
+
+a. Open a command prompt with administrative privileges.
+b. Review the syntax and options of the sfc command.
+C:\Windows\system32> sfc /?
+Question:
+What option would you use if you only wanted to scan the integrity of all the protected system files?
+
+sfc /verifyonly
+
+
+Question:
+What would you add to the command so you can view the output one page at a time?
+
+| more
+
+
+Question:
+Enter the command to log off your computer. Record the command below
+
+shutdown /l
+
+
+Log back into the computer and shut it down in 120 seconds using the command line.
+Questions:
+Record the command below. What warning message did you see?
+
+
+Windows will shutdown in 2 minutes
+
+
+What command would you use to abort the shutdown?
+
+shutdown /a
+
+
+
+**11.4.5.3 Lab - Other Useful Commands **
+
+Use the net user command to verify the user has been created.
+Question:
+When does the password expire?
+
+11/19/2020
+
+
+**11.5.2.4 Lab - Share Resources**
+
 
 
 
