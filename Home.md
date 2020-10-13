@@ -1156,8 +1156,113 @@ When does the password expire?
 **11.5.2.4 Lab - Share Resources**
 
 
+What is the name of your computer? Provide your computer name and shared folder name to your partner.
+
+DESKTOP-SJ07LJ4
+
+Network Path: \\DESKTOP-SJ07LJ4\ShareESA
 
 
+What is the name of your partner’s computer and shared folder from your partner?
 
 
+\\DESKTOP-SJ07LJ4\ShareESA
 
+**Access a Shared Folder on a Remote Computer**
+
+When you have successfully accessed the resource, the content in the folder ShareXX is displayed.
+Questions:
+Can you open the Brief file?
+
+Já.
+
+Can you delete the Brief file? What happens?
+
+Nei er ekki með permission fyrir því.
+
+**Change the permissions of a shared folder.**
+
+What are the default permissions?
+
+Allir geta lesið gögnin.
+
+What needs to be changed to allow any remote users to make changes in the ShareXX folder?
+
+Setja tick with change leyfa.
+
+Can you open the Brief file?
+
+Já
+
+Can you delete the Brief file? What happens?
+
+Já, hún eyðist.
+
+What can you do to assign a drive letter to your partner’s shared folder?
+
+Map network drive.
+
+
+**11.5.6.2 Lab - Windows Remote Desktop and Assistance**
+
+
+Question:
+Record the name of this computer:
+
+DESKTOP-SJ07LJ4
+
+
+Click Advanced settings.
+Question:
+What is the current Remote Desktop Port?
+
+3389
+
+You can also use this computer’s IP address for Remote Desktop connection. Record the IP address.
+Question:
+What CLI command would you use to get the IP address?
+
+ipconfig
+
+
+**Add a user that can remotely access the computer.**
+
+
+Username: user2
+Password: user2
+
+What message is displayed on the remote computer and how much time is mentioned?
+
+Viltu leyfa tengingu við tölvuna? hefur 30 sek til að svara.
+
+
+**Enable Remote Assistance**
+
+
+What is the default amount of time remote assistance invitations remain open?
+
+sex klukkutímar
+
+What are the ways to send an invitation to a trusted person with Remote Assistance?
+
+boð skrá, boð í gegnum tölvupóst og easy connect
+
+
+What type of scenarios are most appropriate for Remote Assistance in contrast with Remote Desktop?
+
+þegar þú vilt hafa meiri stjórn á hvað notandi sem tengist tölvunni þinni getur gert.
+
+
+2. How many simultaneous users can access a Windows computer at a single time?
+
+einn
+
+3. What type of security components are implemented with Windows Remote Desktop?
+
+net authentication
+tékkar hvort notandi sem tengist hafi leyfi til að tengjast
+
+
+4. How could remote desktop be used as a beneficial technology in the workplace?
+
+Til að tengjast t.d. server eða tölvu sem er annars staðar. Til að hjálpa með eða laga.
