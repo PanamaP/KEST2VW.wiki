@@ -1266,3 +1266,121 @@ tékkar hvort notandi sem tengist hafi leyfi til að tengjast
 4. How could remote desktop be used as a beneficial technology in the workplace?
 
 Til að tengjast t.d. server eða tölvu sem er annars staðar. Til að hjálpa með eða laga.
+
+
+
+**Öryggismál **
+
+**13.2.3.7 Bitlocker and Bitlocker To Go**
+
+
+What is the function of a TPM in relation to BitLocker?
+
+tamper-resistant, tryggir að gagnageymslan verði almennilega encryptuð
+
+
+**13.3.2.5 Configure Windows Local Security Policy**
+
+According to the security policy in Step 1, how many times is a user allowed to attempt to login before the account is locked?
+
+eftir fimm tilraunir.
+
+How long should the user have to wait before attempting to log back in?
+
+fimm mín.
+
+
+Step 6: Configure additional Local Policies security settings
+a. In Local Security Policy, click User Rights Assignment under Local Policies to view the security settings.
+b. Although none of the security settings need to be modified to meet the security policy requirements,
+spend some time viewing the default settings.
+Question:
+Are there any you would recommend changing? Why?
+
+Access computer from network, útaf því það er stillt á everyone.
+
+
+**13.3.3.6 Configure Users and Groups in Windows**
+
+
+Step 1: Access Local Users and Groups Manager.
+In this step, log on the computer using an account with administrative privileges provided by the instructor. In
+this lab, the initial user ITEUser is used and Studentxx and Staffxx accounts will be created.
+a. Click Control Panel > in the small icons view, click Administrative Tools > click Computer
+Management. Click Local Users and Groups.
+b. In the Local Users and Groups Manager, select the Users folder.
+Question:
+What are the names of the accounts listed?
+
+
+Adminstrator, DefaultAccount,Guest, Notandi, test, WDAGUtilityAccount
+
+
+Select the Groups folder. Name five groups from the list
+
+Administrators, Guests, Users, Power Users, Remote Desktop Users
+
+
+Click the Users folder. Right-click your account and select Properties. Click the Member Of tab.
+Question:
+Which group does your account belong to?
+
+Administrators & Users
+
+
+Step 2: Create new users.
+
+What is Student01 required to do when logging in the first time?
+
+Breyta lykilorði
+
+
+What group does Student01 belong to?
+
+Users
+
+
+From the description, can the members of the Users group make system wide changes? What can the
+Users group do on the computer?
+
+Nei þeir geta það ekki en þeir geta notað flest öll forrit.
+
+Who are the group members? Notandi, staff01, staff02, student01, student02, test
+
+
+Were you successful in creating the new account? Explain
+
+Nei, þarft að vera með admin privileges. Sem users group hefur ekki, því þeim er ekki treystandi.
+
+
+Navigate to www.cisco.com using a web browser.
+Question:
+Were you able to navigate to www.cisco.com? Explain
+
+Já, því notendum er treyst til að fara inná netið. Með grunnstillingunum allavega
+
+
+With the group ITEStaff highlighted, what can the members do in this folder?
+
+Read & execute, List folder contents, Read
+
+Which additional checkbox would you select?
+
+Full control  <--
+
+
+Step 1: Verify and modify folder permissions.
+a. Log off the computer. Log on the computer as Student02.
+b. Navigate to the folder C:\Students. Create a folder named Student02 and create a text document in the
+folder.
+Question:
+Were you successful? Explain
+
+Já, notandin er i student hópnum sem hefur full control
+
+
+Navigate to the folder C:\Staff. Create a folder named Student02 and place a text file in the folder.
+Question:
+Were you successful? Explain
+
+Nei, Notandin hefur ekki aðgang að þessu skjali
