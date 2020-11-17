@@ -1279,7 +1279,7 @@ Til að tengjast t.d. server eða tölvu sem er annars staðar. Til að hjálpa 
 
 
 
-**Öryggismál**
+# **Öryggismál**
 
 **13.2.3.7 Bitlocker and Bitlocker To Go**
 
