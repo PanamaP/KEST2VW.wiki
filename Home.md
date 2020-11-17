@@ -1384,3 +1384,100 @@ Question:
 Were you successful? Explain
 
 Nei, Notandin hefur ekki aðgang að þessu skjali
+
+
+d. Now log off the computer and log on as Student01.
+e. Navigate to C:\. Can you place a text file in the Staff folder? Can you modify the text file in folder
+Student02? Explain. (Note: A reboot may be necessary for Windows 8.1 to enable the change in file and
+folder permission.)
+
+Nei get ekki látið text file í staff folder útaf því notandi er ekki með aðgang að því.
+Já get breytt text file í student folder því notandi hefur full control.
+
+
+l. Navigate to the folder C:\Students.
+Question:
+Are you able to access the content in the Student01 and Student02 folders? Explain.
+
+student02 notandi hefur aðgang að student02 folder en ekki student01 folder
+
+
+m. Log off the computer and logon as Staff01.
+n. Navigate to the folder C:\.
+Question:
+Were you able to access the content in the folders Staff, Student\Student01 and Student\Student02?
+Explain
+
+Já, því notandi staff01 er partur af group ITEStaff sem hefur aðgang að öllu í þeim folderum
+
+
+Question:
+Can you log on as Staff02? Explain
+
+Nei því ég gerði aðgangi óvirkan.
+
+
+Reflection Questions
+1. How would you give administrative privileges on the local computer to all the members of ITEStaff?
+
+bæta ITEStaff hópnum undir hópin Administrator
+
+2. How would you deny access to a file for everyone except the owner?
+
+breyta aðgangi að folderinum með að gefa eiganda fullan stjórn og neita öllu öðrum.
+
+
+**13.3.4.6 Lab - Configure Windows Firewall**
+
+Open File Explorer or Windows Explorer. In the left pane, under Network, expand PC-1.
+Question:
+Under PC-1, are you able to see the shared folder Cisco?
+
+Já, um leið og ég skrái mig inn sem notandi.
+
+
+The normal state for the Windows Firewall is On.
+Question:
+What are the benefits of Windows Firewall?
+
+
+Stöðvar aðgang óviðkomandi aðila/forrita að tölvunni í gegnum netið.
+
+
+Creating too many exceptions in your Programs and Services file can have negative consequences.
+Describe a negative consequence of having too many exceptions.
+
+
+Það er öruggara að hleypa forriti í gegnum eldveggin, það opnar gat í eldvegnum fyrir forritið á meðan það er opið og lokar síðan. Að opna port er áhættusamara, þar sem það er eins og að bora lítið gat í gegnum eldveggin sem verður opið þangað til þú lokar því sjálfur.
+
+
+Can you connect to PC-1 and view the Cisco shared folder?
+
+Nei.
+
+
+Did you receive an error message on PC-2? If so, what was the Error message?
+
+Já, Windows cannot access
+
+
+Can you connect to computer 1? Explain.
+
+Já, afþví að file sharing er ekki lengur stöðvað af eldveggnum.
+
+
+List the short name of four services that are available in the Customize Service Settnigs(<-- typo í pdf-skjalinu) window
+
+AxInstSV, AJRouter, Appinfo, ALG
+
+
+List four of the Specific ICMP types
+
+Redirect, Packet Too Big, Source Quench, Time Exceeded
+
+
+What are some possible reasons you may need to make firewall changes?
+
+
+það þarf stundum að hleypa forriti í gegn Þegar forrit þarf að hafa samband við server til að virka eins og tölvuleikir á netinu.
+Getur þurft að stöðva tenginu forrits við server þegar þú ert að cracka það svo það nái ekki að staðfesta hvort það hafi verið átt við conf file-a.
