@@ -1267,9 +1267,19 @@ tékkar hvort notandi sem tengist hafi leyfi til að tengjast
 
 Til að tengjast t.d. server eða tölvu sem er annars staðar. Til að hjálpa með eða laga.
 
+----------------------------------------------------------------------------------------
 
 
-**Öryggismál **
+
+
+
+
+
+
+
+
+
+**Öryggismál**
 
 **13.2.3.7 Bitlocker and Bitlocker To Go**
 
