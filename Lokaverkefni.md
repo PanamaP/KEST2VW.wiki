@@ -1,0 +1,8 @@
+19/11/2020
+
+13:47 - Set upp windows stýrikerfið á sýndartölvuna og allt í kringum það
+
+14:00 - Bý til powershell sem les úr csv skrá og býr til notendur og lætur þá í viðeigandi hópa. Allir notendur get skráð sig inn.
+
+
+
