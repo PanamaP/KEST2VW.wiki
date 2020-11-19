@@ -9,3 +9,4 @@
 
 15:00 - möppur búnar til með réttum öryggisstillingum
 
+15:03 - Allt komið fyrir utan packet tracer verkefnið.
