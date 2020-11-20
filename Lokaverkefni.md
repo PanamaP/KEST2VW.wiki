@@ -5,7 +5,7 @@
 14:00 - Bý til powershell sem les úr csv skrá og býr til notendur og lætur þá í viðeigandi hópa. Allir notendur get skráð sig inn.
 
 
-14:50 Öryggismál kominn, er að klára gera möppurnar fyrir hverja deild.
+14:50 - Öryggismál kominn, er að klára gera möppurnar fyrir hverja deild.
 
 15:00 - möppur búnar til með réttum öryggisstillingum
 
